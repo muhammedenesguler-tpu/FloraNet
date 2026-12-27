@@ -1,0 +1,9 @@
+SONUÇ (test kümesi, n=10847, 3 tohum; seçimler doğrulamayla)
+Taban çizgileri: çoğunluk 0.0049 · lojistik regresyon 0.6774 ± 0.0000 · MLP 0.7713 ± 0.0047 (test Macro F1)
+Model A (CNN_A3): test Macro F1 0.9286 ± 0.0052 · doğruluk 0.9460 ± 0.0044
+B1 öznitelik çıkarma: test Macro F1 0.9349 ± 0.0063 · doğruluk 0.9483 ± 0.0042 · val 0.9352
+B2 kısmi ince ayar: test Macro F1 0.9604 ± 0.0020 · doğruluk 0.9689 ± 0.0020 · val 0.9599
+B3 tam ince ayar: test Macro F1 0.9758 ± 0.0013 · doğruluk 0.9813 ± 0.0010 · val 0.9749
+Doğrulamaya göre B sıralaması: B3 tam ince ayar > B2 kısmi ince ayar > B1 öznitelik çıkarma. En iyi B: B3 tam ince ayar.
+B3 tam ince ayar − Model A (tohum bazında test Macro F1 farkı): 42: +0.0493, 123: +0.0510, 2026: +0.0411; ortalama +0.0471.
+YANIT: Aktarım öğrenmesi yardımcı oldu: B3 tam ince ayar her tohumda Model A'dan yüksek test Macro F1 aldı (ortalama fark +0.0471).

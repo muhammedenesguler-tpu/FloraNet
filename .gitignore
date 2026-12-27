@@ -1,0 +1,7 @@
+# Veri seti bu depoda tutulmaz (veri/veri_indir.py ile indirilir)
+PlantVillage-Dataset/
+*.keras
+*.joblib
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

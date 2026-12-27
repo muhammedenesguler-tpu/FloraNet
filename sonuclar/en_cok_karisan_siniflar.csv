@@ -1,0 +1,21 @@
+model,gercek,tahmin,adet,gercek_sinifin_%,ayni_bitki
+Model A (sıfırdan CNN),Tomato___Spider_mites Two-spotted_spider_mite,Tomato___healthy,182,17.8,True
+Model A (sıfırdan CNN),Tomato___Target_Spot,Tomato___healthy,111,13.3,True
+Model A (sıfırdan CNN),Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,106,10.4,True
+Model A (sıfırdan CNN),Tomato___Late_blight,Tomato___Early_blight,66,5.8,True
+Model A (sıfırdan CNN),Tomato___Spider_mites Two-spotted_spider_mite,Soybean___healthy,55,5.4,False
+Model A (sıfırdan CNN),Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,53,9.2,True
+Model A (sıfırdan CNN),Tomato___Late_blight,Potato___Late_blight,46,4.1,False
+Model A (sıfırdan CNN),Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,41,13.5,True
+Model A (sıfırdan CNN),Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,27,4.6,True
+Model A (sıfırdan CNN),Tomato___Early_blight,Tomato___Late_blight,26,4.4,True
+B3 tam ince ayar,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,48,8.1,True
+B3 tam ince ayar,Tomato___Early_blight,Tomato___Target_Spot,48,8.0,True
+B3 tam ince ayar,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,46,4.5,True
+B3 tam ince ayar,Tomato___Early_blight,Tomato___Late_blight,39,6.5,True
+B3 tam ince ayar,Tomato___Early_blight,Tomato___Septoria_leaf_spot,29,4.9,True
+B3 tam ince ayar,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,26,0.8,True
+B3 tam ince ayar,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Spider_mites Two-spotted_spider_mite,25,0.8,True
+B3 tam ince ayar,Tomato___Septoria_leaf_spot,Tomato___Target_Spot,24,2.3,True
+B3 tam ince ayar,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,24,7.9,True
+B3 tam ince ayar,Tomato___Tomato_mosaic_virus,Tomato___Spider_mites Two-spotted_spider_mite,14,6.3,True

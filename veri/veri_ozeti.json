@@ -1,0 +1,54 @@
+{
+ "kaynak": "https://github.com/spMohanty/PlantVillage-Dataset.git (raw/color)",
+ "veri_surumu_commit": "7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+ "olusturma_zamani": "2026-12-12 13:18",
+ "ayarlar": {
+  "SEED": 42,
+  "TEST_ORANI": 0.2,
+  "DOGRULAMA_ORANI": 0.2,
+  "DHASH_ESIGI": 0.14,
+  "HASH_BIT": 256,
+  "DUZ_ESIK": 3,
+  "MIN_ETKIN": 32
+ },
+ "toplam_goruntu": 54305,
+ "okunamayan": 0,
+ "sinif_sayisi": 38,
+ "bitki_turu": 14,
+ "en_kucuk_sinif": [
+  "Potato___healthy",
+  152
+ ],
+ "en_buyuk_sinif": [
+  "Orange___Haunglongbing_(Citrus_greening)",
+  5507
+ ],
+ "birebir_kopya_md5_grubu": 21,
+ "grup_sayisi": 53442,
+ "en_buyuk_grup": 28,
+ "kume_boyutlari": {
+  "egitim": 34778,
+  "test": 10847,
+  "dogrulama": 8680
+ },
+ "kontroller": {
+  "grup_cakismasi_egitim_dogrulama": 0,
+  "md5_cakismasi_egitim_dogrulama": 0,
+  "grup_cakismasi_egitim_test": 0,
+  "md5_cakismasi_egitim_test": 0,
+  "grup_cakismasi_dogrulama_test": 0,
+  "md5_cakismasi_dogrulama_test": 0,
+  "sinif_sayisi_egitim": 38,
+  "en_kucuk_sinif_egitim": "Potato___healthy (96)",
+  "sinif_sayisi_dogrulama": 38,
+  "en_kucuk_sinif_dogrulama": "Potato___healthy (27)",
+  "sinif_sayisi_test": 38,
+  "en_kucuk_sinif_test": "Potato___healthy (29)",
+  "toplam_tutarli": 1
+ },
+ "cogunluk_referansi": {
+  "tahmin_edilen_sinif": "Orange___Haunglongbing_(Citrus_greening)",
+  "dogrulama_dogruluk": 0.1,
+  "dogrulama_macro_f1": 0.0048
+ }
+}

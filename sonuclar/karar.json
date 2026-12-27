@@ -1,0 +1,15 @@
+{
+ "en_iyi_B": "B3 tam ince ayar",
+ "val_ortalamalari": {
+  "B1 öznitelik çıkarma": 0.9352,
+  "B2 kısmi ince ayar": 0.9599,
+  "B3 tam ince ayar": 0.9749
+ },
+ "ortalama_fark": 0.0471,
+ "tutarli": true,
+ "cogunluk_test": {
+  "macro_f1": 0.0049,
+  "dogruluk": 0.1021,
+  "macro_kesinlik": 0.0027
+ }
+}
